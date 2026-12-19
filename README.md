@@ -180,3 +180,7 @@ The Kijani Fresh Hub project demonstrates the importance of data cleaning and pr
 By addressing missing values, correcting calculated fields, standardising categorical data, and converting dates, the project produces a more consistent dataset suitable for further analysis.
 
 The cleaned dataset provides a foundation for understanding agricultural transactions, profitability, product performance, transportation efficiency, and business operations.
+
+## RECOMMENDATIONS
+12.1 After calculating the total profit for each town, I found that Nairobi recorded the highest profit; Eldoret had the lowest total profit. Intensify adverts in Nairobi in order to maintain the high record of profits. 
+12.2 
