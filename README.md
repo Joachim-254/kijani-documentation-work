@@ -182,5 +182,17 @@ By addressing missing values, correcting calculated fields, standardising catego
 The cleaned dataset provides a foundation for understanding agricultural transactions, profitability, product performance, transportation efficiency, and business operations.
 
 ## RECOMMENDATIONS
-12.1 After calculating the total profit for each town, I found that Nairobi recorded the highest profit; Eldoret had the lowest total profit. Intensify adverts in Nairobi in order to maintain the high record of profits. 
-12.2 
+12.1 After calculating the total profit for each town, I found that Nairobi recorded the highest profit; Eldoret had the lowest total profit. Intensify adverts in Nairobi in order to maintain the high record of profits. Also solve the issue of pricing of products in Eldoret in order make the prices fair to consumers.
+12.2 After going through information concerning average spoilage in each product category, I found out that fruits suffered more spoilage than any other category. Grains were not untouched, but arrived in a much better condition than than the other two categories.
+In order to curb this product spoilage issue, I recommend that Kijani reduces the quantity of fruits being transported, or better still, transport them in a cool temperature. If the latter can be done for the grains and vegetables too, it could also lower their chances of spoiling.
+12.3  Manage Volatile Monthly Sales
+**Evidence:** Total Revenue is highly volatile across the year. 
+Revenue peaked sharply in **April at about 4.6M**, after rising from a low of 
+**about 2.6M in February**. It then dropped again to about 3.0M in June and 
+3.0M in September, before stabilising at around 3.5M from October to December. 
+Total revenue for the year was **42,638,422**.
+
+**Recommendation:** Kijani should stop ordering a fixed amount every month:
+1. **Plan for the April peak** - Increase stock and staffing in March ahead of April, when demand is highest, to avoid stock-outs.
+2. **Protect the February dip** - Reduce orders in January/February and run a promotion or bundle offer in February to lift sales when they are lowest.
+3. **Use a flexible ordering system** - Base each month's order on the previous month's trend instead of a flat monthly order, so Kijani does not over-stock in low months (like June and September) and cause spoilage.
